@@ -3,7 +3,8 @@
    1 who we are, with the five areas as photo panels   2 what we do, area by area (held chapters)   3 why us (a
    card that lights up, then the proof)   4 who we work with (a ring of
    photos)   5 our work   6 how we've grown   7 what's new   8 start a
-   conversation. Words come from the content layer. Dev-only marks never
+   conversation. (Dec 9: the opening story, then "Tell us what you'd like help with", then what we do, who we
+   work with, our work, how we've grown, what's new.) Words come from the content layer. Dev-only marks never
    reach production. Full site pass Part 5: the hero panels are the doors (no
    quotes); What we do pairs what clients say with what we bring, beside each
    area's featured project; Why Rawlins keeps its card and five tabs. */
@@ -86,6 +87,9 @@ export default function Home() {
         video={{ src: "/videos/home-hero-story-v3.mp4", poster: "/images/pages/home-hero-story-poster.jpg" }}
         hero={
           <div className="fh-center">
+            {/* Dec 9 (Nicole): the Rawlins logo, large, at the front of the home page, above the tagline */}
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img className="fh-logo" src="/images/pages/rawlinslogo-white-wordmark.png" alt="Rawlins" width={1846} height={445} />
             {HOME.eyebrow && <p className="fh-tag">{tagline(HOME.eyebrow)}</p>}
             <h1 className="fh-title">{HOME.headline}</h1>
           </div>
@@ -138,6 +142,19 @@ export default function Home() {
         </div>
       </section>}
       </div>
+
+      {/* 2 · tell us what you'd like help with: pick your problem, see where we'd start (Nicole, Nov 10). Dec 9 (Nicole):
+          moved up from the last section to right after the opening story */}
+      <section className="h-start h-fix" aria-labelledby="h-start">
+        <div className="v8-wrap h-start-in" data-reveal>
+          <h2 id="h-start" className="v8-h2">Tell us what you'd like <span className="hl-glow">help with.</span></h2>
+          <p className="v8-lead">Pick the one that sounds most like you, and we&apos;ll show you where we&apos;d start. Or write your own.</p>
+          <FixPicker fixes={PROBLEMS.map((p) => ({
+            q: p.q, topic: areaOf(p.services[0])?.name ?? "Not sure",
+            services: p.services.map((id) => serviceById(id)).filter(Boolean).map((h) => ({ name: h!.service.name, area: h!.area.name, href: `/services/${h!.area.slug}/${h!.service.slug}`, style: themeStyle(h!.area.id) })),
+          }))} />
+        </div>
+      </section>
 
       {/* 1b · what we do: the five area tiles; the one you point at opens with its line, a quote, and a link
           (Nicole, Nov 10: like the earlier home tiles). The pop-out tour now lives on the Services page. */}
@@ -277,17 +294,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 8 · start a conversation: pick your problem, see where we'd start (Nicole, Nov 10) */}
-      <section className="h-start h-fix" aria-labelledby="h-start">
-        <div className="v8-wrap h-start-in" data-reveal>
-          <h2 id="h-start" className="v8-h2">Tell us what you'd like <span className="hl-glow">help with.</span></h2>
-          <p className="v8-lead">Pick the one that sounds most like you, and we&apos;ll show you where we&apos;d start. Or write your own.</p>
-          <FixPicker fixes={PROBLEMS.map((p) => ({
-            q: p.q, topic: areaOf(p.services[0])?.name ?? "Not sure",
-            services: p.services.map((id) => serviceById(id)).filter(Boolean).map((h) => ({ name: h!.service.name, area: h!.area.name, href: `/services/${h!.area.slug}/${h!.service.slug}`, style: themeStyle(h!.area.id) })),
-          }))} />
-        </div>
-      </section>
     </Panels>
   );
 }

@@ -1811,6 +1811,8 @@ html.pe-deleting, html.pe-deleting * { cursor: pointer !important; }
 .hs-glass { pointer-events: none; border: 1px solid rgba(165, 243, 252, 0.55); background: linear-gradient(135deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0) 42%); box-shadow: 0 0 44px rgba(34, 211, 238, 0.2), inset 0 0 30px rgba(34, 211, 238, 0.08); transform: translateZ(calc(var(--open, 0) * 70px)); opacity: var(--open, 0); }
 .hs:not([data-static]) .hs-hero { position: absolute; inset: 0; z-index: 3; display: grid; place-items: center; padding: 0 clamp(24px, 5vw, 90px); }
 .hs-hero .fh-center { width: min(1320px, 100%); text-align: center; }
+/* Dec 9 (Nicole): the Rawlins logo, large, above the tagline on the home video */
+.fh-logo { display: block; width: min(420px, 60vw); height: auto; margin: 0 auto 28px; filter: drop-shadow(0 2px 14px rgba(0, 0, 0, 0.45)); }
 .hs:not([data-static]) .hs-next { opacity: calc(1 - var(--zoom, 0) * 4); z-index: 4; }
 .hs .hs-pause { z-index: 4; }
 .hs:not([data-static]) .hs-step { position: absolute; top: 50%; z-index: 3; width: min(38%, 560px); opacity: var(--o, 0); transform: translateY(calc(-50% + (1 - var(--o, 0)) * 24px)); pointer-events: none; }
