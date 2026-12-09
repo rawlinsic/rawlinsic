@@ -205,7 +205,7 @@ export const HOME_STORY: { k?: string; h: string; p: string; cta?: { label: stri
 ];
 
 export const HOME = {
-  eyebrow: "Trusted Advisors • Proven Execution",
+  eyebrow: "TRUSTED ADVISORS | EXPERIENCED PRACTITIONERS | HANDS-ON PARTNERS",
   headline: "We help organizations plan, deliver, and adopt better ways of working — from strategy through operations and technology.",
   line: "We find what's broken, fix it, and stay until it runs.",
 };
