@@ -330,7 +330,7 @@ export const HOME_STORY: { k?: string; h: string; p: string; cta?: { label: stri
 
 export const HOME = {
   eyebrow: "TRUSTED ADVISORS | EXPERIENCED PRACTITIONERS | HANDS-ON PARTNERS",
-  headline: "We help agencies move projects from planning to delivery, strengthen everyday operations, and put technology to work for the communities they serve.",
+  headline: "Rawlins helps companies move projects from planning to delivery, strengthen everyday operations, and put technology to work for the communities they serve.",
   line: "We turn recommendations into solutions your team can sustain.",
 };
 
