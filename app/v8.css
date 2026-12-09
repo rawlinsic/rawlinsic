@@ -1945,23 +1945,27 @@ html.pe-deleting, html.pe-deleting * { cursor: pointer !important; }
 .hs:not([data-static]) .hs-step-vis { display: none; }
 .hs[data-static] .hs-step-vis { margin-top: 26px; overflow: hidden; border-radius: 16px; background: #eef3f9; }
 
-/* How we work: the five service areas as still tiles in the frame (Nicole, Nov 9: "just tiles, and 5 of them") */
-.hs-areas { display: grid; grid-template-rows: auto 1fr; gap: 14px; height: 100%; padding: 26px 28px 28px; }
+/* How we work: the five service areas in the frame. Nov 9 (Nicole: "just tiles, and 5 of them"). Dec 9 (Nicole picked
+   option A of three mockups, after "this is also ugly"): five equal rows, each a small photo, the name in dark ink, and
+   an arrow, so no name sits on a photo and no area looks bigger than the others */
+.hs-areas { display: grid; grid-template-rows: auto 1fr; gap: 10px; height: 100%; padding: 30px 34px; }
 .hs-areas-k { margin: 0; color: var(--aqua-ink); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
-.hs-areas ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1.3fr 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 12px; min-height: 0; }
-.hs-areas li:first-child { grid-row: span 2; }
-.hs-areas a { position: relative; display: block; height: 100%; overflow: hidden; border-radius: 14px; color: #fff !important; text-decoration: none; transition: box-shadow 0.25s; }
-.hs-areas a::before { content: ""; position: absolute; left: 0; right: 0; top: 0; z-index: 2; height: 3px; background: var(--aqua); box-shadow: 0 0 12px var(--aqua); }
-.hs-areas a::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10, 18, 32, 0) 35%, rgba(10, 18, 32, 0.86)); }
-.hs-areas img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s; }
-.hs-areas span { position: absolute; left: 14px; right: 14px; bottom: 12px; z-index: 1; font-size: 1.1rem; font-weight: 600; line-height: 1.2; }
-.hs-areas li:first-child span { left: 18px; bottom: 16px; font-size: 1.45rem; }
-.hs-areas a:hover img { transform: scale(1.05); }
-.hs-areas a:hover, .hs-areas a:focus-visible { box-shadow: 0 0 0 2px var(--aqua), 0 0 22px rgba(34, 211, 238, 0.45); }
+.hs-areas ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-rows: repeat(5, 1fr); min-height: 0; }
+.hs-areas li { border-top: 1px solid rgba(29, 55, 89, 0.14); }
+.hs-areas li:last-child { border-bottom: 1px solid rgba(29, 55, 89, 0.14); }
+.hs-areas a { display: flex; align-items: center; gap: 20px; height: 100%; padding: 0 6px; color: #0a1220 !important; text-decoration: none; transition: background-color 0.25s; }
+.hs-areas a::after { content: "\2192"; content: "\2192" / ""; margin-left: auto; padding-left: 12px; color: #0b93b0; font-size: 1.4rem; font-weight: 600; transition: transform 0.25s; }
+.hs-areas img { flex: 0 0 auto; width: 96px; height: 64px; border-radius: 10px; object-fit: cover; }
+.hs-areas span { font-size: 1.1rem; font-weight: 600; line-height: 1.2; }
+.hs-areas a:hover, .hs-areas a:focus-visible { background: rgba(34, 211, 238, 0.08); }
+.hs-areas a:hover::after, .hs-areas a:focus-visible::after { transform: translateX(4px); }
+.hs-areas a:focus-visible { outline: 2px solid var(--aqua); outline-offset: -2px; }
 .hs-pan-in:has(.hs-areas) { padding: 0; align-content: stretch; }
-.hs[data-static] .hs-step-vis .hs-areas { height: auto; padding: 14px; }
-.hs[data-static] .hs-step-vis .hs-areas ul { grid-template-columns: 1fr 1fr; grid-template-rows: none; grid-auto-rows: 120px; }
-.hs[data-static] .hs-step-vis .hs-areas li:first-child { grid-row: auto; grid-column: span 2; }
+.hs[data-static] .hs-step-vis .hs-areas { height: auto; padding: 14px 16px; }
+.hs[data-static] .hs-step-vis .hs-areas ul { grid-template-rows: none; }
+.hs[data-static] .hs-step-vis .hs-areas a { min-height: 72px; gap: 14px; }
+.hs[data-static] .hs-step-vis .hs-areas img { width: 72px; height: 48px; }
+.hs[data-static] .hs-step-vis .hs-areas span { font-size: 1.1rem; }
 
 /* What sets us apart: the headline's letters glow on as you scroll */
 .hs-step .hs-intro h2.hs-glow { margin: 0; font-size: clamp(3rem, 5.4vw, 5.6rem); line-height: 1.02; letter-spacing: -0.03em; }
@@ -2028,7 +2032,6 @@ html.pe-deleting, html.pe-deleting * { cursor: pointer !important; }
 /* Our services on the TV: bigger */
 .hs-areas-k { font-size: 1.1rem; }
 .hs-areas span { font-size: 1.3rem; }
-.hs-areas li:first-child span { font-size: 1.75rem; }
 
 /* preview-only sign-off notes: dark red text so they read clearly (Nicole, Nov 10) */
 .pg-dev { color: #8f1d1d !important; }
