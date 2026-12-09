@@ -1959,7 +1959,7 @@ html.pe-deleting, html.pe-deleting * { cursor: pointer !important; }
 .hs-areas span { font-size: 1.1rem; font-weight: 600; line-height: 1.2; }
 .hs-areas a:hover, .hs-areas a:focus-visible { background: rgba(34, 211, 238, 0.08); }
 .hs-areas a:hover::after, .hs-areas a:focus-visible::after { transform: translateX(4px); }
-.hs-areas a:focus-visible { outline: 2px solid var(--aqua); outline-offset: -2px; }
+.hs-areas a:focus-visible { outline: 2px solid #0b93b0; outline-offset: -2px; } /* the arrow's teal: the aqua was too faint on the light panel */
 .hs-pan-in:has(.hs-areas) { padding: 0; align-content: stretch; }
 .hs[data-static] .hs-step-vis .hs-areas { height: auto; padding: 14px 16px; }
 .hs[data-static] .hs-step-vis .hs-areas ul { grid-template-rows: none; }
