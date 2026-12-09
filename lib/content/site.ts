@@ -304,12 +304,13 @@ export const subsectorHref = (i: Industry, s: Subsector) => `/industries/${i.slu
 export const PROBLEMS: { q: string; services: string[] }[] = [
   /* Nov 13 (Nicole: "we want the most accurate services and areas for these to show"; "videos should not be under people are
      retiring"): each choice opens the services whose own pages name that challenge in their "What we hear" */
+  /* Dec 9 (Nicole): first after "Write your own" */
+  { q: "Our systems don't talk to each other", services: ["automation", "data-governance"] },
   { q: "Our projects are late or over budget", services: ["program-delivery", "proj-delivery", "preconstruction", "owners-rep"] },
   { q: "We're reorganizing or standing up something new", services: ["org-design", "change-mgmt", "exec-advisory", "finance"] },
   { q: "Our people are retiring and no one is ready", services: ["workforce", "operations"] },
   { q: "We don't know what we own or what shape it's in", services: ["asset-mgmt", "mqa"] },
   { q: "Maintenance costs keep climbing", services: ["operations", "asset-mgmt", "outsourcing"] },
-  { q: "Our systems don't talk to each other", services: ["automation", "data-governance"] },
   { q: "We want to use AI responsibly", services: ["ai", "tech-strategy", "data-governance"] },
   { q: "We want a drone program, or to plan for advanced air mobility", services: ["drone-programs", "drone-aam"] },
   { q: "There's grant money out there. Nobody has time to chase it", services: ["grants"] },
