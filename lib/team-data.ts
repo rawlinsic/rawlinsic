@@ -213,7 +213,7 @@ Ron brings enormous experience and ability with him in many facets of Right of W
   },
   {
     id: 47,
-    name: `Sarah Rawlins`,
+    name: `Sarah Lord`,
     photo: `/images/team/sarah.webp`,
     role: `Chief Culture Officer`,
     location: `Nevada`,
