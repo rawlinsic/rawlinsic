@@ -30,7 +30,7 @@ const svc = (id: string, name: string, scene?: SceneKey): Service => ({ id, slug
 
 export const AREAS: Area[] = [
   {
-    id: "strategy", slug: "strategy-organization", name: "Strategy, Organization, and Professional Development",
+    id: "strategy", slug: "strategy-organization", name: "Strategy, Organization, & Professional Development",
     tag: "Direction, structure, & people", scene: "capitol", featuredCase: "cs-strategic",
     services: [
       /* v8: renamed and listed first (handoff v8, section 6, default) */
@@ -97,7 +97,7 @@ export const AREAS: Area[] = [
     id: "tech", slug: "digital-solutions", name: "Digital Solutions",
     tag: "Websites, tools, workflows, data, AI, & training", scene: "network", featuredCase: "cs-pdn",
     services: [
-      svc("portals", "Websites, Portals & Digital Tools", "office"),
+      svc("portals", "Websites, Portals, & Digital Tools", "office"),
       svc("automation", "Integration & Automation"), // v12 rename (was Automation & Integration)
       svc("data-governance", "Data Governance"),
       svc("ai", "AI", "sky"),

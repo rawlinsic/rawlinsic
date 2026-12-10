@@ -1376,7 +1376,7 @@ export const SERVICES: Record<string, SvcData> = {
  },
  "portals": {
   "id": "portals",
-  "name": "Websites, Portals & Digital Tools",
+  "name": "Websites, Portals, & Digital Tools",
   "area": "tech",
   "st": "ok",
   "intro": "We plan, design, and build websites, and the portals and web-based tools that run on them. That can be a public site for an organization or a program, a portal where staff, clients, or partners sign in, or a working application with a database behind it.\n\nWe move manual tools and processes onto the web, automate the routine steps, and connect the site to the systems staff already use, so its tools and dashboards read from one place. We can take on the whole site or one part of it: structure and content, design, the build, SEO, accessibility, hosting, governance, and training for the people who keep it current. We review a full preview copy with the people who will use it before anything goes live.",
@@ -2059,7 +2059,7 @@ export const SERVICES: Record<string, SvcData> = {
 export const AREAS: Record<string, AreaData> = {
  "strategy": {
   "id": "strategy",
-  "name": "Strategy, Organization, and Professional Development",
+  "name": "Strategy, Organization, & Professional Development",
   "tag": "Direction, structure, & people",
   "services": [
    "strategic-planning",
