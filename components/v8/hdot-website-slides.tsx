@@ -134,7 +134,7 @@ export default function HdotWebsiteSlides({ shown, onMapArea }: { shown: boolean
             </div>
             <div><p className="hsm-big">More than a wiki: a technology backbone that touches work across HDOT.</p><p className="hsm-sub">The move is the task. The new build is Rawlins' recommendation, and HDOT decides.</p></div>
           </div>
-          <div className="hsm-sf"><span>HDOT website · internal draft, December 11, 2026</span><span>1</span></div>
+          <div className="hsm-sf"><span>HDOT website · internal draft</span><span>1</span></div>
         </div></section>
 
         <section className="hsm-slide" data-t="Part 1: move the wiki to HDOT as it is"><div className="hsm-stage">
@@ -158,7 +158,7 @@ export default function HdotWebsiteSlides({ shown, onMapArea }: { shown: boolean
             </div>
             <p className="hsm-goal"><b>Goal:</b> HDOT has the full site, the accounts and an owner for each before QRSE support ends in <b>March 2027</b>.</p>
           </div>
-          <div className="hsm-sf"><span>HDOT website · internal draft, December 11, 2026</span><span>2</span></div>
+          <div className="hsm-sf"><span>HDOT website · internal draft</span><span>2</span></div>
         </div></section>
 
         <section className="hsm-slide" data-t="Why Rawlins recommends a new build"><div className="hsm-stage">
@@ -172,7 +172,7 @@ export default function HdotWebsiteSlides({ shown, onMapArea }: { shown: boolean
                   <li><b>Upkeep and security</b><span>It runs on WordPress with many add-ons to keep patched. A PHP security issue held up access during the transfer in October.</span></li>
                   <li><b>Limited functionality</b><span>An older tool, with limits on what it can connect to and automate.</span></li>
                   <li><b>The content is changing anyway</b><span>Forms, manuals and specs are being updated, so perfecting today's copy would mean doing the work twice.</span></li>
-                  <li><b>HDOT has to be able to keep it up</b><span>HDOT should not be left with a site it cannot maintain.</span></li>
+                  <li><b>HDOT has to be able to keep it up</b><span>Today's site takes far more manual upkeep from HDOT than a new build would. HDOT should not be left with a site it cannot maintain.</span></li>
                 </ol></div>
               <div className="hsm-box hsm-navy"><p className="hsm-lab">What Rawlins recommends</p>
                 <ul className="hsm-recs">
@@ -182,11 +182,12 @@ export default function HdotWebsiteSlides({ shown, onMapArea }: { shown: boolean
                   <li>A platform built to connect to HDOT's systems</li>
                   <li>Content that staff can update without a developer</li>
                   <li>Rawlins can build and maintain it, or train HDOT staff</li>
+                  <li>Staff keep using today's site as it is while the new one is built, so their work is not disrupted</li>
                 </ul></div>
             </div>
-            <div className="hsm-notes2"><p className="hsm-box"><b>The same start as the bigger picture:</b> built once, then connected as far as HDOT chooses.</p><p className="hsm-box"><b>What decides the build:</b> who will maintain it, and any State rules on where and how it is built.</p></div>
+            <div className="hsm-notes2"><p className="hsm-box"><b>The rebuild is the first step, not an extra:</b> even if HDOT keeps today's site as it is, Rawlins would not leave it on WordPress or its current hosting, so it would be rebuilt either way. That rebuild is the start of the new build: built once, then connected as far as HDOT chooses.</p><p className="hsm-box"><b>What decides the build:</b> who will maintain it, and any State rules on where and how it is built.</p></div>
           </div>
-          <div className="hsm-sf"><span>HDOT website · internal draft, December 11, 2026</span><span>3</span></div>
+          <div className="hsm-sf"><span>HDOT website · internal draft</span><span>3</span></div>
         </div></section>
 
         <section className="hsm-slide" data-t="One site that connects HDOT's systems"><div className="hsm-stage hsm-dark">
@@ -197,7 +198,7 @@ export default function HdotWebsiteSlides({ shown, onMapArea }: { shown: boolean
             <Hub items={D.hub} kind="sys" onMapArea={onMapArea}><b>One HDOT site</b><span>one web address</span></Hub>
             <p className="hsm-fine">Examples from Rawlins' assessment, not a final list. What HDOT keeps, adds or drops is still being assessed. Each connection depends on what a system's API allows and what HDOT approves.</p>
           </div>
-          <div className="hsm-sf"><span>HDOT website · internal draft, December 11, 2026</span><span>4</span></div>
+          <div className="hsm-sf"><span>HDOT website · internal draft</span><span>4</span></div>
         </div></section>
 
         <section className="hsm-slide" data-t="One site as HDOT's technology backbone"><div className="hsm-stage">
@@ -215,7 +216,7 @@ export default function HdotWebsiteSlides({ shown, onMapArea }: { shown: boolean
             </div>
             <p className="hsm-fine">Examples from Rawlins' assessment, not a final list. What HDOT keeps, adds or drops is still being assessed. Also named: Power BI, eBuilder.</p>
           </div>
-          <div className="hsm-sf"><span>HDOT website · internal draft, December 11, 2026</span><span>5</span></div>
+          <div className="hsm-sf"><span>HDOT website · internal draft</span><span>5</span></div>
         </div></section>
 
         <section className="hsm-slide" data-t="What a connected site could do"><div className="hsm-stage">
@@ -233,7 +234,7 @@ export default function HdotWebsiteSlides({ shown, onMapArea }: { shown: boolean
             </div>
             <p className="hsm-band"><span className="hsm-lab">A working example</span>The Louisiana DOTD PDN website, built by Rawlins: a guide, a resource library and comment routing in one place</p>
           </div>
-          <div className="hsm-sf"><span>HDOT website · internal draft, December 11, 2026</span><span>6</span></div>
+          <div className="hsm-sf"><span>HDOT website · internal draft</span><span>6</span></div>
         </div></section>
 
         <section className="hsm-slide" data-t="The pieces shape each other, so plan them together"><div className="hsm-stage">
@@ -254,7 +255,7 @@ export default function HdotWebsiteSlides({ shown, onMapArea }: { shown: boolean
               <div className="hsm-box hsm-navy hsm-ask"><p className="hsm-lab">What this asks of us</p><p className="hsm-q">When a platform, process or form comes up with HDOT, ask what the website should do with it.</p><p className="hsm-s">Planned together, the pieces can be built once. Decided separately, they are harder to connect later.</p></div>
             </div>
           </div>
-          <div className="hsm-sf"><span>HDOT website · internal draft, December 11, 2026</span><span>7</span></div>
+          <div className="hsm-sf"><span>HDOT website · internal draft</span><span>7</span></div>
         </div></section>
 
         <section className="hsm-slide" data-t="How Part 2 connects to our work"><div className="hsm-stage hsm-dark">
@@ -264,7 +265,7 @@ export default function HdotWebsiteSlides({ shown, onMapArea }: { shown: boolean
           <div className="hsm-body">
             <Hub items={D.team} kind="team" onMapArea={onMapArea}><b>Part 2</b><span>one connected HDOT site</span></Hub>
           </div>
-          <div className="hsm-sf"><span>HDOT website · internal draft, December 11, 2026</span><span>8</span></div>
+          <div className="hsm-sf"><span>HDOT website · internal draft</span><span>8</span></div>
         </div></section>
 
         <section className="hsm-slide" data-t="Questions for HDOT"><div className="hsm-stage">
@@ -276,19 +277,18 @@ export default function HdotWebsiteSlides({ shown, onMapArea }: { shown: boolean
               <div className="hsm-qcol"><p className="hsm-lab">The bigger picture</p><ol>
                 <li><span className="hsm-qn">1</span><p>What are HDOT's big priorities, department-wide?<small>Recorded so far: connecting systems through Salesforce, a statewide AI policy with training, and permitting (Administration); one current source of truth (Highways); an AI strategy by 2029 (Director).</small></p></li>
                 <li><span className="hsm-qn">2</span><p>What isn't working today, and how would you like your processes to work?</p></li>
-                <li><span className="hsm-qn">3</span><p>Where there's no process today, may Rawlins recommend one as part of the build?</p></li>
-                <li><span className="hsm-qn">4</span><p>Which integrations are under way or planned (for example HaulHub and HeadLight), who are the contacts, and can Rawlins join?</p></li>
+                <li><span className="hsm-qn">3</span><p>Which integrations are under way or planned (for example HaulHub and HeadLight), who are the contacts, and can Rawlins join?</p></li>
               </ol></div>
               <div className="hsm-qcol"><p className="hsm-lab">The move and the build</p><ol>
-                <li><span className="hsm-qn">5</span><p>Who owns and posts content after the move?</p></li>
-                <li><span className="hsm-qn">6</span><p>Who will maintain the site, and do they see any issue with how it's built?</p></li>
-                <li><span className="hsm-qn">7</span><p>Are there State or HDOT rules on where and how the site is built?</p></li>
-                <li><span className="hsm-qn">8</span><p>Should the construction wiki stay a standalone site, and how should it relate to HDOT's other sites?</p></li>
+                <li><span className="hsm-qn">4</span><p>Who owns and posts content after the move?</p></li>
+                <li><span className="hsm-qn">5</span><p>Who will maintain the site, and do they see any issue with how it's built?</p></li>
+                <li><span className="hsm-qn">6</span><p>Are there State or HDOT rules on where and how the site is built?</p></li>
+                <li><span className="hsm-qn">7</span><p>Should the construction wiki stay a standalone site, and how should it relate to HDOT's other sites?</p></li>
               </ol></div>
             </div>
             <p className="hsm-cta">Which of these can HDOT answer this week?</p>
           </div>
-          <div className="hsm-sf"><span>HDOT website · internal draft, December 11, 2026</span><span>9</span></div>
+          <div className="hsm-sf"><span>HDOT website · internal draft</span><span>9</span></div>
         </div></section>
         </div>
         <div className="hsm-deckbar">

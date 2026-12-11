@@ -32,6 +32,7 @@ export default function HdotSoftwareMap({ vars }: { vars: CSSProperties }) {
   const [view, setView] = useState<View>("software");
   const [typed, setTyped] = useState(""); // the search box as typed
   const [st, setSt] = useState<number | null>(null);
+  const [hc, setHc] = useState(false); // the charts hidden
   const [area, setArea] = useState<string | null>(null);
   const [sel, setSel] = useState<Row | null>(null);
   const [ready, setReady] = useState(false); // in the browser: the detail panel can be drawn
@@ -122,7 +123,7 @@ export default function HdotSoftwareMap({ vars }: { vars: CSSProperties }) {
     <>
       <section className="hsm hsm-page" style={vars}>
         <div className="hsm-hero"><div className="hsm-wrap">
-          <p className="hsm-eyebrow">Hawaii DOT · internal draft for the Rawlins team · December 11, 2026</p>
+          <p className="hsm-eyebrow">Hawaii DOT · internal draft for the Rawlins team</p>
           <h1>HDOT software map</h1>
           <p className="hsm-lead">The software, platforms and websites named in Rawlins' assessment documents, meetings and emails about HDOT, grouped by work area. Select a tile to read what the sources say about it.</p>
           <p className="hsm-caution"><b>Draft, not confirmed by HDOT.</b> This map shows what Rawlins' sources say. Some entries may be inaccurate, incomplete or out of date. What HDOT uses, keeps, adds or drops is still being assessed.</p>
@@ -138,7 +139,7 @@ export default function HdotSoftwareMap({ vars }: { vars: CSSProperties }) {
             <div className="hsm-tabs">
               {VIEWS.map(([v, label]) => <button key={v} className="hsm-tab" aria-pressed={view === v} onClick={() => pickView(v)}>{label}<small>{TOTAL[v]}</small></button>)}
             </div>
-            <section className="hsm-panel" hidden={!isH}>
+            <section className="hsm-panel" hidden={!isH || hc}>
               <h2 className="hsm-eyebrow">By status</h2>
               <div className="hsm-sbar">
                 {D.stat.map((s, i) => (c[i] ? <button key={i} className={`hsm-seg hsm-s${i}`} style={{ width: `${(100 * c[i]) / tot}%` }} title={`${s}: ${c[i]}`} aria-label={`${s}: ${c[i]}`} onClick={() => setSt(st === i ? null : i)} /> : null))}
@@ -147,7 +148,7 @@ export default function HdotSoftwareMap({ vars }: { vars: CSSProperties }) {
                 {D.stat.map((s, i) => <button key={i} className="hsm-chip" aria-pressed={st === i} onClick={() => setSt(st === i ? null : i)}><span className={`hsm-dot hsm-s${i}`} />{s} <b>{c[i] || 0}</b></button>)}
               </div>
             </section>
-            <section className="hsm-panel" hidden={!isH}>
+            <section className="hsm-panel" hidden={!isH || hc}>
               <h2 className="hsm-eyebrow">By area</h2>
               <div className="hsm-areas">
                 {AK.filter((k) => per[k].length).map((k) => {
@@ -168,6 +169,7 @@ export default function HdotSoftwareMap({ vars }: { vars: CSSProperties }) {
               <input type="search" placeholder="Search a name, owner or anything in the notes" aria-label="Search" value={typed} onChange={(ev) => setTyped(ev.target.value)} />
               <span className="hsm-count">{cur.length} shown of {base.length}</span>
               <button className="hsm-clear" hidden={!(q || st !== null || area)} onClick={clear}>Clear filters</button>
+              <button type="button" className="hsm-clear" hidden={!isH} onClick={() => setHc(!hc)}>{hc ? "Show the charts" : "Hide the charts"}</button>
             </div>
           </div>
 
