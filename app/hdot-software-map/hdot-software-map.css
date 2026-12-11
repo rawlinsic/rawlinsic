@@ -47,6 +47,9 @@
 .hsm .hsm-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 4px}
 .hsm .hsm-tools input{flex:1 1 260px;max-width:440px;border:1.5px solid var(--light);border-radius:999px;padding:10px 18px;font:inherit;background:var(--white)}
 .hsm .hsm-tools .hsm-count{color:var(--slate);font-size:.95rem}
+.hsm .hsm-chtog{display:flex;justify-content:flex-end;margin:12px 0 -4px}
+.hsm .hsm-chtog[hidden]{display:none}
+.hsm .hsm-chtog button{border:0;background:none;color:var(--glow-ink);font-weight:700;padding:4px}
 .hsm .hsm-tools .hsm-clear{border:0;background:none;color:var(--glow-ink);font-weight:700;padding:4px}
 .hsm .hsm-group{margin:22px 0 8px}
 .hsm .hsm-group h3{margin:0 0 10px;font-size:1.5rem;font-weight:600;line-height:1.15;letter-spacing:-.022em;color:var(--navy);display:flex;align-items:baseline;gap:10px}

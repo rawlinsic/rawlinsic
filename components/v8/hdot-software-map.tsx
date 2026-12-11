@@ -131,7 +131,7 @@ export default function HdotSoftwareMap({ vars }: { vars: CSSProperties }) {
 
         <div className="hsm-wrap"><div className="hsm-secnav" role="group" aria-label="Sections">
           <button className="hsm-pill" aria-pressed={sec === "map"} onClick={() => pickSection("map")}>Software map</button>
-          <button className="hsm-pill" aria-pressed={sec === "slides"} onClick={() => pickSection("slides")}>The HDOT website</button>
+          <button className="hsm-pill" aria-pressed={sec === "slides"} onClick={() => pickSection("slides")}>Proposed HDOT site</button>
         </div></div>
 
         <div ref={mapSec} hidden={sec !== "map"}>
@@ -139,6 +139,7 @@ export default function HdotSoftwareMap({ vars }: { vars: CSSProperties }) {
             <div className="hsm-tabs">
               {VIEWS.map(([v, label]) => <button key={v} className="hsm-tab" aria-pressed={view === v} onClick={() => pickView(v)}>{label}<small>{TOTAL[v]}</small></button>)}
             </div>
+            <div className="hsm-chtog" hidden={!isH}><button type="button" onClick={() => setHc(!hc)}>{hc ? "Show the charts" : "Hide the charts"}</button></div>
             <section className="hsm-panel" hidden={!isH || hc}>
               <h2 className="hsm-eyebrow">By status</h2>
               <div className="hsm-sbar">
@@ -169,7 +170,6 @@ export default function HdotSoftwareMap({ vars }: { vars: CSSProperties }) {
               <input type="search" placeholder="Search a name, owner or anything in the notes" aria-label="Search" value={typed} onChange={(ev) => setTyped(ev.target.value)} />
               <span className="hsm-count">{cur.length} shown of {base.length}</span>
               <button className="hsm-clear" hidden={!(q || st !== null || area)} onClick={clear}>Clear filters</button>
-              <button type="button" className="hsm-clear" hidden={!isH} onClick={() => setHc(!hc)}>{hc ? "Show the charts" : "Hide the charts"}</button>
             </div>
           </div>
 

@@ -113,7 +113,7 @@ export default function HdotWebsiteSlides({ shown, onMapArea }: { shown: boolean
 
   return (
     <section className="hsm-wrap hsm-slides" hidden={!shown}>
-      <h2 className="hsm-h">The HDOT website</h2>
+      <h2 className="hsm-h">Proposed HDOT site</h2>
       <div className="hsm-why">
         <p className="hsm-eyebrow">Why this is on the software map page</p>
         <p>Many of the systems on the map are ones the HDOT website could connect to. These slides lay out the website work for the Rawlins team: step 1 is moving today's wiki to HDOT as it is, and after that Rawlins recommends a new build that could connect to HDOT's systems and work as a tool itself.</p>
@@ -185,7 +185,7 @@ export default function HdotWebsiteSlides({ shown, onMapArea }: { shown: boolean
                   <li>Staff keep using today's site as it is while the new one is built, so their work is not disrupted</li>
                 </ul></div>
             </div>
-            <div className="hsm-notes2"><p className="hsm-box"><b>The rebuild is the first step, not an extra:</b> even if HDOT keeps today's site as it is, Rawlins would not leave it on WordPress or its current hosting, so it would be rebuilt either way. That rebuild is the start of the new build: built once, then connected as far as HDOT chooses.</p><p className="hsm-box"><b>What decides the build:</b> who will maintain it, and any State rules on where and how it is built.</p></div>
+            <div className="hsm-notes2"><p className="hsm-box"><b>The rebuild is the first step, not an extra:</b> even if HDOT keeps today's site as it is, Rawlins would recommend not leaving it on WordPress or its current hosting, which means a rebuild either way. That rebuild is the start of the new build: built once, then connected as far as HDOT chooses.</p><p className="hsm-box"><b>What decides the build:</b> who will maintain it, and any State rules on where and how it is built.</p></div>
           </div>
           <div className="hsm-sf"><span>HDOT website · internal draft</span><span>3</span></div>
         </div></section>
