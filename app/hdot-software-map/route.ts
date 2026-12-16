@@ -8,7 +8,7 @@ export function GET() {
   return new Response(HDOT_SOFTWARE_MAP_HTML, {
     headers: {
       "Content-Type": "text/html; charset=utf-8",
-      "X-Robots-Tag": "noindex, nofollow",
+      "X-Robots-Tag": "noindex, nofollow, noarchive, nosnippet, noimageindex",
     },
   });
 }
