@@ -356,7 +356,7 @@ export const WHY: [string, string][] = [
   ["Built to move fast", "We're a nimble, lean firm, and that works in your favor. You won't get bogged down in big-company bureaucracy or a lengthy chain of approvals to reach the people doing the work. We get started quickly, adjust when things change, and get the job done."],
   ["Strategy and build under one roof", "Former agency leaders work alongside our in-house digital solutions team, so the plan and tools your project calls for come from one firm. Websites, workflows, dashboards, training, and more."],
   ["We build on systems you already own", "We use the systems and licenses you already own, and connect them. We can also build a custom solution if that's the right fit. Every build is documented and handed over, and you own the end result. We're also around to upkeep afterwards if desired."],
-  ["We stay until it runs", "Recommendations are where we start. We write the manuals and procedures, build the tools, train your people, and stay until your team runs it on its own."],
+  ["We stay until your ? runs", "Recommendations are where we start. We write the manuals and procedures, build the tools, train your people, and stay until your team runs it on its own."],
 ];
 
 /* How we've grown (content updates v4, 7.6). Also shows on Who we are. */
