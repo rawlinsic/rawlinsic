@@ -100,3 +100,9 @@
 .fc-pk-opts i { width: 26px; height: 26px; border-radius: 6px; border: 2px solid var(--s2); }
 .fc-pk-now { margin-top: 10px !important; font-size: 20px; color: var(--body); }
 .fc-pk-after { position: absolute; left: 104px; right: 104px; bottom: 84px; font-size: 21px; color: var(--body); }
+
+/* one typeface for labels (no serif italic before the team picks one); visible edge on light chips */
+.fc-root .sw-job { font-family: var(--font-sans); font-style: normal; }
+.fc-root .sw-chip { box-shadow: inset 0 0 0 1px var(--rule); }
+/* cover line kept below the title */
+.fc-cv-line { top: 260px; }

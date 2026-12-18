@@ -38,7 +38,7 @@ export default function BrandChoicesPage() {
   const total = SLIDES.length;
   const vars = mockVars(systemById(PICK.system), accentById(PICK.accent)) as CSSProperties;
   return (
-    <main className={`bd-root ${CHOICE_FONT_VARS}`} style={vars}>
+    <main className={`bd-root fc-root ${CHOICE_FONT_VARS}`} style={vars}>
       <Deck slides={SLIDES.map(({ id, title, section }) => ({ id, title, section }))}>
         {SLIDES.map(({ id, C }, k) => <C key={id} n={k + 1} total={total} />)}
       </Deck>
